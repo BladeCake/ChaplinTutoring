@@ -1,0 +1,87 @@
+:root {
+  /* Palette pulled from the flyer */
+  --pink: #e0337a;
+  --pink-deep: #c41f63;
+  --pink-note: #fbd3dc;
+  --yellow: #f8e27e;
+  --peach: #f9d6c6;
+  --lime: #c6dc4a;
+  --plum: #3b2a5c;
+  --ink: #2e2a4f;
+  --paper: #fffdf8;
+
+  --font-display: 'Sniglet', 'Comic Sans MS', system-ui, sans-serif;
+  --font-hand: 'Patrick Hand SC', 'Comic Sans MS', cursive;
+  --font-body: 'Mali', 'Trebuchet MS', system-ui, sans-serif;
+
+  --border: 3px solid var(--ink);
+  --shadow: 5px 5px 0 var(--ink);
+  --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  color-scheme: light;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  /* faint dotted notebook texture */
+  background-image: radial-gradient(rgba(46, 42, 79, 0.07) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.1;
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px dashed var(--pink);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
